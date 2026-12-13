@@ -1,0 +1,61 @@
+h1{
+    background-color: aqua;
+    color:brown;
+    box-sizing: border-box;
+    border-top:2px solid black;
+    border-bottom:2px solid black;
+    border-right:2px solid black;
+    border-left:2px solid black;
+    marigin:auto;
+    display:inline-block;
+    text-align:center;
+    color:black;
+    font-size:15px;
+}
+.kumo{
+    background-color: rgb(255, 0, 183);
+color: bisque;
+box-sizing: border-box;
+border-top: 5px solid red;
+border-right:2px solid red;
+border-left:2px solid red;
+border-bottom:5px solid red;
+border-radius: 10px;
+padding: 15px;
+margin: auto;
+color:black;
+font-size:15px;
+}
+header{
+    text-align: center;
+    font-size: 15px;
+}
+.kuil{
+  background-color: hsl(141, 100%, 50%);
+color: #c65916;
+box-sizing: border-box;
+border-top: 5px solid hsl(261, 100%, 50%);
+border-right:2px solid #0008ff;
+border-left:2px solid hsl(232, 100%, 50%);
+border-bottom:5px solid #0004ff;
+border-radius: 10px;
+padding: 15px;
+margin: auto;
+color:black:
+font-size:15px;
+}
+.kayal{
+     background-color: hwb(343 0% 0%);
+color: hwb(164 9% 22%);
+box-sizing: border-box;
+border-top: 5px solid hwb(62 0% 0%);
+border-right:2px solid lab(93.78% -15.32 92.04);
+border-left:2px solid hwb(57 0% 0%);
+border-bottom:5px solid #ffe600;
+border-radius: 10px;
+padding: 15px;
+margin: auto;
+color:black;
+font-size:15px;
+    
+}
